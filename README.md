@@ -1,73 +1,88 @@
-<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="35" />
-<h1 align="center">Hi 👋, I'm Mohamed Mostafa</h1>
+# Hi 👋, I'm Mohamed Mostafa Ragab
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-mustafa-rajab" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" height="30" />
-  </a>
-  <a href="https://github.com/mohamed-mostafa-ragab" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" height="30" />
-  </a>
-  <a href="https://mohamedmostafa27.netlify.app/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/googlechrome.svg" height="30" />
-  </a>
-</p>
+### Junior Backend .NET Developer | C# | ASP.NET Core | SQL Server
+
+I'm a Computer Science graduate from Fayoum University (Class of 2025), passionate about backend development and building practical web applications using the .NET ecosystem.
+
+- 🎯 Currently focused on **Backend Development with .NET**
+- 💻 Working with **C#, ASP.NET Core, Web API, Entity Framework Core, and SQL Server**
+- 🚀 Building personal and academic projects to strengthen my backend development skills
+- 🌱 Continuously improving my problem-solving and software development skills
+- 📍 Based in Egypt
 
 ---
 
-![](https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif)
+### 🛠️ Technical Skills
 
-### <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="45" /> About Me:
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=cs,dotnet,visualstudio,sqlserver,git,github,html,css,js,bootstrap,typescript,angular](https://skillicons.dev/icons?i=cs,dotnet,visualstudio,sqlserver,git,github,html,css,js,bootstrap,typescript,angular)" /> \</p>
 
-- 💼 I'm currently working, but not yet in the tech field (transitioning into development)
-- 🎯 Aspiring **Junior .NET Developer**
-- 💻 I use daily: **C#**, **ASP.NET Core**, **Entity Framework Core**, **SQL Server**
-- 🚀 I build real-world projects and focus on backend development
-- 🧪 Interested in automation testing using **Selenium**
-- ⚡ Fun fact: I enjoy solving real problems more than just watching tutorials 😄
+**Backend:** C#, OOP, ASP.NET Core, ASP.NET Core MVC, Web API, Entity Framework Core, LINQ
 
----
+**Database:** Microsoft SQL Server
 
-### 🧑‍💻 Tech I work on :
+**Frontend:** HTML, CSS, JavaScript, Bootstrap, TypeScript, Angular
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,sqlserver,js,react,git,github" />
-  </a>
-</p>
+**Tools:** Visual Studio, Git, GitHub
 
 ---
 
-### 🚀 My Projects:
+### 🚀 Featured Projects
 
-- 🏥 **Pharmacy Management System**  
-  https://github.com/mohamed-mostafa-ragab/Pharmacy  
-  Full CRUD system using ASP.NET Core MVC + EF Core with dynamic form handling  
+**1. StudentStudyTracker – Personal Project (In Progress)**
 
-- 🏋️ **Gym Management System**  
-  https://github.com/mohamed-mostafa-ragab/GymManagmentSystem  
-  Manage members, sessions & bookings with clean architecture and validation  
+A study management platform designed for Egyptian high school students to organize and track their learning progress.
 
----
+- Student and admin accounts
+- Subject and lesson management
+- Tracking lesson attendance, studying progress, and homework
 
-### 📊 My Github Stats:
+**Technologies:** ASP.NET Core, C#, Entity Framework Core, SQL Server, Angular, TypeScript
 
-![Mohamed's github streak](https://streak-stats.demolab.com?user=mohamed-mostafa-ragab&theme=dark&mode=weekly)
+🔗 [View Repository](https://github.com/mohamed-mostafa-ragab/StudentStudyTracker)
 
 ---
 
-⏳ **Year Progress:** { ██████████▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ } 34%  
+**2. CureAndCare – Pharmacy Management System**
+
+A graduation project designed to manage pharmacy operations, including medicines, inventory, suppliers, customers, and sales invoices.
+
+**Technologies:** ASP.NET Core MVC, Entity Framework Core, SQL Server
+
+🔗 [View Repository](https://github.com/mohamed-mostafa-ragab/Pharmacy)
 
 ---
 
-### 🌐 Portfolio:
+**3. E-Commerce API**
 
-https://mohamedmostafa27.netlify.app/
+A RESTful API for e-commerce operations, including product management, authentication, orders, and shopping cart functionality.
+
+**Technologies:** ASP.NET Core Web API, Entity Framework Core, SQL Server, JWT, LINQ, Swagger
+
+🔗 [View Repository](https://github.com/mohamed-mostafa-ragab/E-Commerce)
 
 ---
 
-### 💡 Current Focus:
+**4. Gym Management System**
 
-- Improving backend architecture
-- Mastering ASP.NET Core APIs
-- Preparing for Junior .NET opportunities
+A web application for managing gym members, subscriptions, trainers, attendance, and payments using a three-tier architecture.
+
+**Technologies:** ASP.NET Core MVC, Entity Framework Core, SQL Server, Bootstrap
+
+🔗 [View Repository](https://github.com/mohamed-mostafa-ragab/GymManagmentSystem)
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=mohamed-mostafa-ragab&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=mohamed-mostafa-ragab\&show_icons=true\&theme=tokyonight)" height="165" />
+&#x20; \<img src="[https://streak-stats.demolab.com?user=mohamed-mostafa-ragab&theme=tokyonight](https://streak-stats.demolab.com?user=mohamed-mostafa-ragab\&theme=tokyonight)" height="165" />
+\</p>
+
+---
+
+### 🤝 Connect With Me
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/muhammad-mustafa-rajab](https://www.linkedin.com/in/muhammad-mustafa-rajab)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" height="35" />   \</a>   \<a href="[https://github.com/mohamed-mostafa-ragab](https://github.com/mohamed-mostafa-ragab)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="35" />   \</a>   \<a href="[https://mohamed-mostafa-fullstack-portfolio.vercel.app/](https://mohamed-mostafa-fullstack-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)" />   \</a> \</p>
+
+📧 **Email:** [mohamedmostafaragab00@gmail.com](mailto\:mohamedmostafaragab00@gmail.com)
